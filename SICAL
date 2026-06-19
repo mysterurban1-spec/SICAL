@@ -1,0 +1,17 @@
+# Python program to calculate Simple Interest
+
+# 1. Take inputs from the user
+principal = float(input("Enter the principal amount (P): "))
+rate = float(input("Enter the annual rate of interest (R %): "))
+time = float(input("Enter the time period in years (T): "))
+
+# 2. Apply the Simple Interest formula
+simple_interest = (principal * rate * time) / 100
+
+# 3. Calculate total amount payable
+total_amount = principal + simple_interest
+
+# 4. Display the calculated results
+print(f"\n--- Calculation Results ---")
+print(f"Simple Interest Earned: ${simple_interest:.2f}")
+print(f"Total Value (Principal + Interest): ${total_amount:.2f}")
